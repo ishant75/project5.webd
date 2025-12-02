@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Tech Blog</title>
+    
+    <style>
+        /* Base Styles */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4; /* Light gray background */
+            color: #333;
+        }
+
+        /* Center Content */
+        .container {
+            width: 80%;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Header & Nav */
+        header {
+            background-color: #007bff; /* Blue header */
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+        }
+        
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        /* Layout (Main + Sidebar) */
+        .main-layout {
+            display: flex;
+            gap: 20px; /* Space between article and sidebar */
+            padding: 20px 0;
+        }
+
+        .article-area {
+            flex: 3; /* Article is wider */
+            background-color: white;
+            padding: 20px;
+        }
+
+        .sidebar {
+            flex: 1; /* Sidebar is narrower */
+            padding: 20px;
+            background-color: #e9ecef; /* Slightly darker sidebar */
+        }
+        
+        /* Widget Styling */
+        .sidebar h3 {
+            color: #007bff;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+        
+        .sidebar ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .sidebar a {
+            text-decoration: none;
+            color: #333;
+        }
+        
+        /* Comment Styling */
+        .comment-box {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-top: 10px;
+            background-color: #fff;
+        }
+        
+        /* Tags */
+        .tag {
+            display: inline-block;
+            background-color: #007bff;
+            color: white;
+            padding: 4px 8px;
+            margin: 5px 5px 5px 0;
+            border-radius: 3px;
+            font-size: 0.9em;
+            text-decoration: none;
+        }
+
+        /* Mobile Adjustments (Stacks columns) */
+        @media (max-width: 600px) {
+            .main-layout {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Tech Daily Digest</h1>
+            <nav>
+                <a href="#">Home</a>
+                <a href="#">AI</a>
+                <a href="#">Gadgets</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container main-layout">
+        
+        <main class="article-area">
+            
+            <h2>The Future of Smart Homes: Voice and Vision</h2>
+            <p style="font-style: italic; color: #555;">Posted by: John Techie | Date: Dec 2, 2025</p>
+
+            <p>Smart homes are moving beyond simple voice commands. The next wave of technology focuses on **ambient computing**, where devices sense our needs before we even ask. This involves a lot of AI and sophisticated sensors working together in the background.</p>
+            
+            <p>For example, your home could automatically adjust lighting based on whether you're reading a book or watching a movie, without you having to touch an app or say a word. It's about making technology disappear into the environment.</p>
+
+            <h3>Comments (Static)</h3>
+            <div class="comment-box">
+                <p><strong>Jane D.:</strong> I love this! I hope the tech gets cheaper soon.</p>
+            </div>
+            <div class="comment-box">
+                <p><strong>Mike S.:</strong> Great article. But what about privacy?</p>
+            </div>
+
+            <h4 style="margin-top: 25px;">Add a Comment:</h4>
+            <form>
+                <input type="text" placeholder="Your Name" style="width: 100%; padding: 8px; margin-bottom: 10px; box-sizing: border-box;">
+                <textarea placeholder="Your Comment (Static, won't save)" rows="4" style="width: 100%; padding: 8px; box-sizing: border-box;"></textarea>
+                <button type="submit" style="background-color: #007bff; color: white; padding: 10px 15px; border: none; cursor: pointer;">Post</button>
+            </form>
+
+        </main>
+        
+        <aside class="sidebar">
+            
+            <div class="widget">
+                <h3>Categories</h3>
+                <ul>
+                    <li><a href="#">AI & Robotics</a></li>
+                    <li><a href="#">Gadgets</a></li>
+                    <li><a href="#">Cybersecurity</a></li>
+                </ul>
+            </div>
+
+            <div class="widget" style="margin-top: 20px;">
+                <h3>Tags</h3>
+                <div>
+                    <a href="#" class="tag">#SmartHome</a>
+                    <a href="#" class="tag">#AI</a>
+                    <a href="#" class="tag">#TechNews</a>
+                    <a href="#" class="tag">#IoT</a>
+                </div>
+            </div>
+            
+        </aside>
+    </div>
+
+    <footer style="background-color: #333; color: white; text-align: center; padding: 10px 0;">
+        <p>&copy; 2025 Simple Tech Blog</p>
+    </footer>
+
+</body>
+</html>
